@@ -17,11 +17,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I'm Tianyu. I am a Ph.D. student at Dartmouth College. I have the great honor of being advised by [Prof. Yaoqing Yang](https://sites.google.com/site/yangyaoqingcmu/).
+Hi, I'm Tianyu. I am a 2nd year Ph.D. student at Dartmouth College. I have the great honor of being advised by [Prof. Yaoqing Yang](https://sites.google.com/site/yangyaoqingcmu/).
 
-I am passionate about model diagnostics and mechanistic interpretability . My  current research is focused on
+I am passionate about model diagnostics and LLM optimization. My  current research is focused on
 
-- understanding the mechanisms, dynamics and generalization of LLMs  from the perspective of random matrix theory, high-dimensional statistics and loss landscape;
+- understanding the mechanisms, optimization, dynamics and generalization of LLMs  from the perspective of random matrix theory, high-dimensional statistics and loss landscape;
 - leveraging  model/data diagnostics and interpretability insights to improve the transparency, robustness and efficiency  of (scientific) machine learning.
 
 # 📖 Educations
