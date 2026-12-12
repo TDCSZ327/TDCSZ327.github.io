@@ -22,7 +22,7 @@ Hi, I'm Tianyu. I am a 2-nd year Ph.D. student at Dartmouth College. I have the 
 I am passionate about model diagnostics and LLM optimization. My  current research is focused on
 
 - understanding the mechanisms, optimization, dynamics and generalization of LLMs  from the perspective of random matrix theory, high-dimensional statistics and loss landscape;
-- leveraging  model/data diagnostics and interpretability insights to improve the transparency, robustness and efficiency  of (scientific) machine learning.
+- leveraging  model/data diagnostics and interpretability insights to improve the transparency, robustness and efficiency  of (automated) machine learning and RSI.
 
 # 📖 Educations
 
