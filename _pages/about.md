@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I'm Tianyu. I am a 2nd year Ph.D. student at Dartmouth College. I have the great honor of being advised by [Prof. Yaoqing Yang](https://sites.google.com/site/yangyaoqingcmu/).
+Hi, I'm Tianyu. I am a 2-nd year Ph.D. student at Dartmouth College. I have the great honor of being advised by [Prof. Yaoqing Yang](https://sites.google.com/site/yangyaoqingcmu/).
 
 I am passionate about model diagnostics and LLM optimization. My  current research is focused on
 
@@ -32,6 +32,7 @@ I am passionate about model diagnostics and LLM optimization. My  current resear
 
 
 # 🔥 News
+- *2026.10*:  Happy to serve as a SPC Member for IJCAI 2027 .
 - *2026.04*:  Three Papers are accepted by [ICML 2026](https://icml.cc/) . 
 - *2026.04*:  Two Papers are accepted by [ACL 2026](https://2026.aclweb.org/) .  
 - *2026.03*: Our work“Depth, Not Data: An Analysis of Hessian Spectral Bifurcation”  is accepted by [ISIT 2026](https://2026.ieee-isit.org/) .  
